@@ -4,7 +4,7 @@ Hi Charles.  That code is really fantastic. Not.
 
 ## Xiaotao's Comments
 ### Discussion point
-*days of missing date count with 0 step or NULL
+* days of missing date count with 0 step or NULL
 
 >I copy the assignment instruction here below for comparison. 
 >doesn't format perfectly for the wiki
