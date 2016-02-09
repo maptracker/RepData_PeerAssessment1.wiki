@@ -5,8 +5,8 @@ Hi Charles.  That code is really fantastic. Not.
 ## Xiaotao's Comments
 ### Loading and preprocessing the data
 Show any code that is needed to
-* Load the data (i.e. `read.csv()`)
-* Process/transform the data (if necessary) into a format suitable for your analysis
+1. Load the data (i.e. `read.csv()`)
+2. Process/transform the data (if necessary) into a format suitable for your analysis
 >it is very cool to translate intervals into real time
 
 ### What is mean total number of steps taken per day?
