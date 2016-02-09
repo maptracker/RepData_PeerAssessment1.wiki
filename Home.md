@@ -6,7 +6,7 @@ Hi Charles.  That code is really fantastic. Not.
 ### Loading and preprocessing the data
 Show any code that is needed to
 1. Load the data (i.e. `read.csv()`)
-`it is very cool to translate intervals into real time`
+>it is very cool to translate intervals into real time
 2. Process/transform the data (if necessary) into a format suitable for your analysis
 
 
