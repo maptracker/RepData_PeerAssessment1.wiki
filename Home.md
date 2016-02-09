@@ -3,6 +3,12 @@ Welcome to the RepData_PeerAssessment1 wiki!
 Hi Charles.  That code is really fantastic. Not.
 
 ## Xiaotao's Comments
+### Discussion point
+*days of missing date count with 0 step or NULL
+
+>I copy the assignment instruction here below for comparison. 
+>doesn't format perfectly for the wiki
+
 ### Loading and preprocessing the data
 Show any code that is needed to
 
