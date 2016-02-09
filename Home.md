@@ -5,6 +5,7 @@ Hi Charles.  That code is really fantastic. Not.
 ## Xiaotao's Comments
 ### Loading and preprocessing the data
 Show any code that is needed to
+
 1. Load the data (i.e. `read.csv()`)
 
 2. Process/transform the data (if necessary) into a format suitable for your analysis
