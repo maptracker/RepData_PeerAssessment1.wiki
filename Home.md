@@ -26,7 +26,7 @@ the dataset.
 1. Make a histogram of the total number of steps taken each day
 
 > it is not the histogram the instruction is looking for, 
-> but the graph is rather informative for those days that missing data
+> but the graph is rather informative for those days that have missing data
 
 2. Calculate and report the **mean** and **median** total number of steps taken per day
 
