@@ -4,8 +4,8 @@ Hi Charles.  That code is really fantastic. Not.
 
 ## Xiaotao's Comments
 ### Discussion point
-* days of missing date count with 0 step or NULL
-
+* days of missing data count with 0 step or NULL
+* what is the correct answer for mean and median steps
 >I copy the assignment instruction here below for comparison. 
 >doesn't format perfectly for the wiki
 
@@ -39,6 +39,10 @@ the dataset.
 2. Which 5-minute interval, on average across all the days in the dataset, contains the maximum number of steps?
 
 
+>the real time annotation and color looks great
+>i think your text using the wrong interval number, interval 835 shouldn't be 8:35am
+>it is also very interested to see a steps hike between 15:30 and 16:00, afternoon tea?
+
 ### Imputing missing values
 
 Note that there are a number of days/intervals where there are missing
@@ -49,10 +53,16 @@ bias into some calculations or summaries of the data.
 
 2. Devise a strategy for filling in all of the missing values in the dataset. The strategy does not need to be sophisticated. For example, you could use the mean/median for that day, or the mean for that 5-minute interval, etc.
 
+>it is definitely better approach to separate weekend and weekday 
+>I prefer make a data frame/matrix with interval as row, weekend and weekday as column, much easier to debug and code
+
 3. Create a new dataset that is equal to the original dataset but with the missing data filled in.
 
 4. Make a histogram of the total number of steps taken each day and Calculate and report the **mean** and **median** total number of steps taken per day. Do these values differ from the estimates from the first part of the assignment? What is the impact of imputing missing data on the estimates of the total daily number of steps?
 
+>again, bar plot for each day here instead of histogram
+>have a hard time to understand the graph "specific changes due to imputation"
+>it almost impossible to understand it without looking at the code
 
 ### Are there differences in activity patterns between weekdays and weekends?
 
