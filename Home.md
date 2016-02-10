@@ -4,8 +4,7 @@ Hi Charles.  That code is really fantastic. Not.
 
 ## Xiaotao's Comments
 ### Discussion point
-* days of missing data count with 0 step or NULL
-* what is the correct answer for mean and median steps
+* days of missing data should count as 0 or NULL
 >I copy the assignment instruction here below for comparison. 
 >doesn't format perfectly for the wiki
 
